@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anshuman Verma — Full-Stack Developer</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" href="av.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="av-touch.png">
+<meta name="description" content="Anshuman Verma, a full-stack developer and AI/ML student at AKGEC in Ghaziabad. Explore web apps, a 3D campus game and freelance services.">
+<link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="av" viewBox="0 0 72 38"><path fill="currentColor" stroke="none" d="M0 37 17 1H25L42 37H32L21 12 10 37Z"/><path fill="#9375ff" stroke="none" d="M30 1H40L51 26 62 1H72L55 37H47Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path d="M9 22v-3c-4 1-4-2-6-2.5M15 22v-4a3 3 0 0 0-1-2c3-.4 7-1.4 7-6a5 5 0 0 0-1.5-4 6 6 0 0 0-.2-4s-1.5-.2-4.3 1.6a12 12 0 0 0-6 0C6.2 1.8 4.7 2 4.7 2a6 6 0 0 0-.2 4A5 5 0 0 0 3 10c0 4.6 4 5.6 7 6a3 3 0 0 0-1 2v2"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="Anshuman Verma home"><svg viewBox="0 0 72 38" aria-hidden="true"><use href="#av"/></svg></a>
+<nav id="navigation"><a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<div class="actions"><button id="theme" aria-label="Toggle light and dark theme"><svg><use href="#sun"/></svg></button><a class="btn small" href="#contact">Let's talk <svg class="up"><use href="#arrow"/></svg></a>
+<button id="toggle" aria-controls="navigation" aria-expanded="false" aria-label="Menu">☰</button></div>
+</div></header>
+<main>
+<section id="home">
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="wrap hero">
+<div class="intro">
+<a class="available" href="#contact"><i></i>Available for work</a>
+<h1>Anshuman<br><span>Verma.</span></h1>
+<div class="role">Full-Stack Developer <b>·</b> AI/ML Enthusiast</div>
+<p>I’m a computer science student building web apps, exploring AI and creating interactive experiences.</p>
+<div class="buttons"><a class="btn purple" href="#projects">View projects <svg><use href="#arrow"/></svg></a><a class="btn" href="Anshuman-Verma-CV.pdf" download>Download CV <svg><use href="#down"/></svg></a></div>
+<div class="social"><a href="https://github.com/Anshuman118" aria-label="GitHub"><svg><use href="#git"/></svg></a><a href="https://www.linkedin.com/in/anshuman-verma-14228a433/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><circle cx="7" cy="7" r=".65"/><path d="M7 11v6m4-6v6m0-3a3 3 0 0 1 6 0v3"/></svg></a><a href="mailto:tanshuman118@gmail.com" aria-label="Send email"><svg><use href="#mail"/></svg></a><em></em><span>Ghaziabad, India</span></div>
+</div>
+<div class="art" aria-hidden="true"><img src="knot.webp" alt="" fetchpriority="high"></div>
+</div>
+<a class="scroll" href="#about"><span></span>Scroll to explore</a>
+</section>
+<section class="wrap part split" id="about"><div><small>01 / About</small><h2>About me</h2><p>I'm Anshuman Verma, a third-year Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning. I'm passionate about web development, problem-solving and building practical applications. I'm currently exploring full-stack development, DSA and AI-powered technologies.</p>
+<a href="#contact" class="link">Hire me ↗</a></div>
+<article class="panel"><small>2024 — 2028</small><h3>B.Tech in Computer Science &amp; Engineering</h3><p>Artificial Intelligence &amp; Machine Learning</p><hr>Ajay Kumar Garg Engineering College, Ghaziabad<p>Dr. A.P.J. Abdul Kalam Technical University</p></article></section>
+<section class="wrap part" id="skills"><small>02 / Toolkit</small><h2>Technical skills</h2><div id="stack" class="grid"></div></section>
+<section class="wrap part" id="projects"><small>03 / Portfolio</small><h2>Selected projects</h2><div id="work" class="grid"></div>
+<div class="panel github"><a href="https://github.com/Anshuman118"><svg><use href="#git"/></svg> Anshuman118 ↗</a><div id="repos">Explore my repositories on GitHub.</div></div>
+</section>
+<section class="wrap part" id="services"><small>04 / Services</small><h2>How I can help</h2><div class="grid" id="offers"></div></section>
+<section class="wrap part split" id="contact"><div><small>05 / Contact</small><h2>Let's build something <span>together.</span></h2><p>Have an internship opportunity or a project in mind? Tell me about it.</p>
+<a class="contact" href="mailto:tanshuman118@gmail.com">tanshuman118@gmail.com ↗</a><a class="contact" href="tel:+916398291788">+91 6398291788</a><p>Ghaziabad, India</p><a class="link" href="https://github.com/Anshuman118">GitHub ↗</a> &nbsp; <a href="https://www.linkedin.com/in/anshuman-verma-14228a433/" target="_blank" rel="noopener noreferrer" class="link">LinkedIn ↗</a></div>
+<form id="message" class="panel"><label>Full name<input name="person" autocomplete="name" required maxlength="80"></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Subject<input name="subject" required maxlength="120"></label><label>Project description<textarea name="details" rows="4" maxlength="1200" required></textarea></label><button class="btn purple">Create email <svg class="up"><use href="#arrow"/></svg></button><p id="feedback" role="status">Opens your email app for review and sending.</p></form></section>
+</main>
+<footer class="wrap">© 2026 Anshuman Verma <a href="#home">Back to top ↑</a></footer>
+<dialog><button aria-label="Close" id="close">×</button><div id="detail"></div></dialog>
+</body></html>
